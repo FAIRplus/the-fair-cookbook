@@ -27,7 +27,8 @@ html:
     <script>
       mermaid.init()
     </script>
-  google_analytics_id       : "UA-171697285-1"  # A GA id that can be used to track book views.
+    <!-- 100% privacy-first analytics -->
+    <script data-detect-404="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
   comments:
     hypothesis: false
     # utterances:
