@@ -27,7 +27,8 @@ jobs:
     - name: Record used pip packages
       run: pip freeze
     - name: Install mermaid via npm
-      run: npm install @mermaid-js/mermaid-cli
+      # Mermaid CLI 12 removed -w, which the PNG conversion steps use.
+      run: npm install @mermaid-js/mermaid-cli@11.17.0
     - name: Record mermaid version
       run: ./node_modules/.bin/mmdc -V
     - name: Search all mermaid files and record a list of them
