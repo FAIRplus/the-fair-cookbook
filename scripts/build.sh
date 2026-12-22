@@ -1,5 +1,6 @@
 echo 'Install mermaid via npm'
-npm install @mermaid-js/mermaid-cli
+# Mermaid CLI 12 removed -w, which the PNG conversion commands use.
+npm install @mermaid-js/mermaid-cli@11.17.0
 
 echo 'Record mermaid version'
 ./node_modules/.bin/mmdc -V
