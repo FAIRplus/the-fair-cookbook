@@ -104,6 +104,7 @@ Based on these criteria, find the right tool in the table below. Jump to the sec
 | TopBraid Composer (ME)1                   | ✅   |                 |                |            |               |
 | RML-based tools (RML mapper, SDM-RDFizer) |     | ✅               | ✅              |            |               |
 | SPARQL-Generate                           |     | ✅               | ✅              |            |               |
+| SPARQL Anything                           |     | ✅               | ✅              |            | +/-           |
 | Ontop (RDB only)                          |     | ✅               | ✅              |            | ✅             |
 | Virtuoso (proprietary tool)                                 |     |                 | ✅              |            | ✅             |
 | Custom code                               |     | ✅               |                | ✅          |               |
@@ -249,6 +250,17 @@ There are other RML-based conversion tools that are more tailored to particular 
 
 *   To quickly write and test queries (on small datasets), use the [SPARQL-Generate Playground](https://ci.mines-stetienne.fr/sparql-generate/playground.html) web-application.
 *   The [SPARQL-Generate executable jar](https://ci.mines-stetienne.fr/sparql-generate/language-cli.html) is a CLI (command line interface) tool for executing SPARQL-Generate queries. 
+
+
+#### SPARQL Anything
+
+[SPARQL Anything](https://sparql-anything.cc/) is an open-source (Apache 2.0) Semantic Web re-engineering tool for querying and converting heterogeneous non-RDF data sources using **standard SPARQL 1.1** queries. It implements **Façade-X** (standardized in the [W3C Data Façades Community Group](https://www.w3.org/community/facade-x/)), a minimal RDF meta-model that exposes diverse formats — including CSV, spreadsheets, JSON, XML, YAML, Parquet, HTML, Markdown, and archives — as RDF through a `SERVICE <x-sparql-anything:...>` clause.
+
+Compared with mapping-language tools or template extensions, SPARQL Anything lets users reuse standard SPARQL 1.1 syntax without learning a dedicated mapping language or grammar extension, and supports both on-the-fly querying (`SELECT`) without prior conversion and RDF graph materialization (`CONSTRUCT`) into target ontologies. It can be run as a cross-platform command-line executable JAR (Java 21+), an HTTP server, a Java library, a Python library ([PySPARQL-Anything](https://github.com/SPARQL-Anything/PySPARQL-Anything)), or a Docker image.
+
+*   Documentation: [SPARQL Anything documentation](https://sparql-anything.readthedocs.io/stable/)
+*   Source & download: [SPARQL Anything (GitHub)](https://github.com/SPARQL-Anything/sparql.anything) ([releases](https://github.com/SPARQL-Anything/sparql.anything/releases))
+*   Reference: Asprino, L., Daga, E., Gangemi, A., & Mulholland, P. (2023). *Knowledge Graph Construction with a Façade: A Unified Method to Access Heterogeneous Data Sources on the Web*. ACM Transactions on Internet Technology, 23(1). [https://doi.org/10.1145/3555312](https://doi.org/10.1145/3555312)
 
 
 ### Virtual graph
